@@ -1,0 +1,71 @@
+{
+  "latest_version": "1.2.0",
+  "release_date": "2026-07-19",
+  "developer": "MX-ssmhd",
+  "developer_url": "https://github.com/ssmhdssmhd",
+  "project_url": "https://github.com/ssmhdssmhd/easytunnel",
+  "download_url": "https://github.com/ssmhdssmhd/easytunnel/releases/latest",
+  "release_notes_url": "https://github.com/ssmhdssmhd/easytunnel/releases",
+  "min_required_version": "1.0.0",
+  "files": {
+    "windows_exe": {
+      "filename": "EasyTunnel.exe",
+      "size": "约30MB",
+      "url": "https://github.com/ssmhdssmhd/easytunnel/releases/latest/download/EasyTunnel.exe"
+    },
+    "windows_portable": {
+      "filename": "EasyTunnel_portable.zip",
+      "size": "约27MB",
+      "url": "https://github.com/ssmhdssmhd/easytunnel/releases/latest/download/EasyTunnel_portable.zip"
+    },
+    "linux": {
+      "filename": "EasyTunnel_linux",
+      "size": "约29MB",
+      "url": "https://github.com/ssmhdssmhd/easytunnel/releases/latest/download/EasyTunnel_linux"
+    }
+  },
+  "changelog": [
+    {
+      "version": "1.2.0",
+      "date": "2026-07-19",
+      "title": "新增公网IP监控、DDNS和Cloudflare Tunnel",
+      "changes": [
+        "📡 新增公网IP实时监控功能",
+        "🌐 新增DDNS动态域名解析（阿里云/腾讯云/Cloudflare）",
+        "☁️ 新增Cloudflare Tunnel免费隧道集成",
+        "🔄 IP变化自动触发DDNS更新",
+        "📊 IP变化历史记录",
+        "⚡ 多IP查询API轮询，提高可靠性",
+        "📥 自动下载cloudflared工具",
+        "📝 新增详细使用教程文档"
+      ]
+    },
+    {
+      "version": "1.1.0",
+      "date": "2026-07-19",
+      "title": "新增在线升级功能",
+      "changes": [
+        "⬆️ 新增 GitHub 在线版本检测功能",
+        "🔔 升级对话框展示版本信息和更新内容",
+        "👨‍💻 显示开发者信息: MX-ssmhd",
+        "📝 详细的更新日志展示",
+        "🔗 一键跳转到下载页面",
+        "⚡ 异步检测，不阻塞主界面"
+      ]
+    },
+    {
+      "version": "1.0.0",
+      "date": "2026-07-19",
+      "title": "首个正式版本发布",
+      "changes": [
+        "🎉 首次发布 EasyTunnel 内网穿透工具",
+        "🔌 支持 UPnP 自动端口映射",
+        "🚇 支持 TCP 隧道转发（客户端+服务端模式）",
+        "🧪 内置 Web 测试服务器",
+        "🎨 图形化界面，操作简单",
+        "📦 支持打包成单文件 EXE，内置Python运行环境",
+        "💻 开发者: MX-ssmhd"
+      ]
+    }
+  ]
+}
